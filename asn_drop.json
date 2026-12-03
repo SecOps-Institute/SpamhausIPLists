@@ -81,7 +81,7 @@
 {"asn":47893,"rir":"ripencc","domain":"bignet.ua","cc":"UA","asname":"R-TEL-AS"}
 {"asn":47926,"rir":"ripencc","domain":"bignet.ua","cc":"UA","asname":"LIRUKRAINE"}
 {"asn":47945,"rir":"ripencc","domain":"bignet.ua","cc":"UA","asname":"R-TEL-AS"}
-{"asn":48090,"rir":"ripencc","domain":"dmzhost.co","cc":"SC","asname":"DMZHOST"}
+{"asn":48090,"rir":"ripencc","domain":"dmzhost.co","cc":"GB","asname":"DMZHOST"}
 {"asn":48198,"rir":"ripencc","domain":"avtotrans","cc":"UA","asname":"AVTOTRANS-EURO-AS"}
 {"asn":48214,"rir":"ripencc","domain":"lordvps.net","cc":"IR","asname":"GAJNET-CDN-IRAN"}
 {"asn":48589,"rir":"ripencc","domain":"imtigernet","cc":"GB","asname":"TIGER"}
@@ -480,4 +480,4 @@
 {"asn":402253,"rir":"arin","domain":"skntelecom.com","cc":"KN","asname":"SKN-NETWORK-1"}
 {"asn":402647,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"NETRONEX_SOLUTIONS"}
 {"asn":403005,"rir":"arin","domain":"blatant.host","cc":"SC","asname":"BLATANTHOST"}
-{"type":"metadata","timestamp":1796126204,"size":43011,"records":482,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
+{"type":"metadata","timestamp":1796291804,"size":43011,"records":482,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
