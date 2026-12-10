@@ -18,7 +18,6 @@
 {"asn":8649,"rir":"ripencc","domain":"zexotek.de","cc":"DE","asname":"Webtraffic"}
 {"asn":9164,"rir":"ripencc","domain":"bignet.ua","cc":"UA","asname":"R-TEL-AS"}
 {"asn":9504,"rir":"ripencc","domain":"darkness-reigns.net","cc":"NL","asname":"DARKNESS-REIGNS-AS1"}
-{"asn":11527,"rir":"arin","domain":"xproxies.com","cc":"US","asname":"NOVABROADBAND"}
 {"asn":13875,"rir":"arin","domain":"mxfiber.com","cc":"HK","asname":"AS13875-MX-FIBER"}
 {"asn":14576,"rir":"arin","domain":"king-servers.com","cc":"US","asname":"HOSTING-SOLUTIONS"}
 {"asn":14956,"rir":"arin","domain":"cloudzy.com","cc":"IR","asname":"ROUTERHOSTING"}
@@ -481,4 +480,4 @@
 {"asn":402253,"rir":"arin","domain":"skntelecom.com","cc":"KN","asname":"SKN-NETWORK-1"}
 {"asn":402647,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"NETRONEX_SOLUTIONS"}
 {"asn":403005,"rir":"arin","domain":"blatant.host","cc":"SC","asname":"BLATANTHOST"}
-{"type":"metadata","timestamp":1796734604,"size":43107,"records":483,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
+{"type":"metadata","timestamp":1796860604,"size":43021,"records":482,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
