@@ -340,7 +340,7 @@
 {"asn":209413,"rir":"ripencc","domain":"dedik.io","cc":"LV","asname":"DEDIK-CH"}
 {"asn":209425,"rir":"ripencc","domain":"lordvps.net","cc":"IR","asname":"KOI-AS"}
 {"asn":209605,"rir":"ripencc","domain":"serveroffer.lt","cc":"LT","asname":"hostbaltic"}
-{"asn":209847,"rir":"ripencc","domain":"stark-industries.solutions","cc":"MD","asname":"THE"}
+{"asn":209847,"rir":"ripencc","domain":"stark-industries.solutions","cc":"MD","asname":"NL-FIOD-SEIZED-ASN"}
 {"asn":209868,"rir":"ripencc","domain":"kontrast.md","cc":"MD","asname":"Contrust-Solutions"}
 {"asn":209883,"rir":"ripencc","domain":"kontrast.md","cc":"MD","asname":"Contrust-Solutions"}
 {"asn":209889,"rir":"ripencc","domain":"kontrast.md","cc":"MD","asname":"Contrust-Solutions"}
@@ -399,7 +399,7 @@
 {"asn":213897,"rir":"ripencc","domain":"bubblesalter","cc":"BE","asname":"BUBBLES-AS"}
 {"asn":213921,"rir":"ripencc","domain":"davidascottmotorsltd","cc":"GB","asname":"DA-MOTORS-AS"}
 {"asn":213995,"rir":"ripencc","domain":"frostyhosting","cc":"RU","asname":"FROSTYHOSTING-AS"}
-{"asn":213999,"rir":"ripencc","domain":"stark-industries.solutions","cc":"MD","asname":"THE-CLIENTS"}
+{"asn":213999,"rir":"ripencc","domain":"stark-industries.solutions","cc":"MD","asname":"NL-FIOD-SEIZED-ASN"}
 {"asn":214351,"rir":"ripencc","domain":"as214351.com","cc":"GB","asname":"DEAVAU"}
 {"asn":214357,"rir":"ripencc","domain":"almaseabi.net","cc":"IR","asname":"First-Host"}
 {"asn":214422,"rir":"ripencc","domain":"qwins.co","cc":"EE","asname":"NET67X"}
@@ -480,4 +480,4 @@
 {"asn":402253,"rir":"arin","domain":"skntelecom.com","cc":"KN","asname":"SKN-NETWORK-1"}
 {"asn":402647,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"NETRONEX_SOLUTIONS"}
 {"asn":403005,"rir":"arin","domain":"blatant.host","cc":"SC","asname":"BLATANTHOST"}
-{"type":"metadata","timestamp":1796860604,"size":43021,"records":482,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
+{"type":"metadata","timestamp":1797285404,"size":43043,"records":482,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
