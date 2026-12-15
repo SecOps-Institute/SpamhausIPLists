@@ -18,6 +18,7 @@
 {"asn":8649,"rir":"ripencc","domain":"zexotek.de","cc":"DE","asname":"Webtraffic"}
 {"asn":9164,"rir":"ripencc","domain":"bignet.ua","cc":"UA","asname":"R-TEL-AS"}
 {"asn":9504,"rir":"ripencc","domain":"darkness-reigns.net","cc":"NL","asname":"DARKNESS-REIGNS-AS1"}
+{"asn":11527,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"NOVABROADBAND"}
 {"asn":13875,"rir":"arin","domain":"mxfiber.com","cc":"HK","asname":"AS13875-MX-FIBER"}
 {"asn":14576,"rir":"arin","domain":"king-servers.com","cc":"US","asname":"HOSTING-SOLUTIONS"}
 {"asn":14956,"rir":"arin","domain":"cloudzy.com","cc":"IR","asname":"ROUTERHOSTING"}
@@ -103,7 +104,9 @@
 {"asn":52138,"rir":"ripencc","domain":"darkness-reigns.net","cc":"NL","asname":"DARKNESS-REIGNS-AS3-B"}
 {"asn":52209,"rir":"ripencc","domain":"lordvps.net","cc":"IR","asname":"LORDVPSNLNETWORKNL"}
 {"asn":53958,"rir":"arin","domain":"auproxies.com","cc":"US","asname":"BART-BM"}
+{"asn":54255,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"BS"}
 {"asn":54497,"rir":"arin","domain":"lhwebtech.com","cc":"US","asname":"LHWEBTECH-AS"}
+{"asn":54590,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"BLUE-SPECTRUMS"}
 {"asn":54801,"rir":"arin","domain":"zillionnetwork.com","cc":"HK","asname":"ZILLION-NETWORK"}
 {"asn":55154,"rir":"arin","domain":"madgenius.com","cc":"US","asname":"MADGEN-01"}
 {"asn":55748,"rir":"apnic","domain":"morsejp.com","cc":"JP","asname":"MORSE-JP"}
@@ -324,16 +327,19 @@
 {"asn":207713,"rir":"ripencc","domain":"gir.network","cc":"RU","asname":"GIR-AS"}
 {"asn":207812,"rir":"ripencc","domain":"dm-auto.eu","cc":"BG","asname":"DM_AUTO"}
 {"asn":207957,"rir":"ripencc","domain":"serv.host","cc":"UA","asname":"ServHost-AS"}
+{"asn":207976,"rir":"ripencc","domain":"ipswat.com","cc":"US","asname":"Spectriot"}
 {"asn":207986,"rir":"ripencc","domain":"ozon.ru","cc":"RU","asname":"OZON-BANK-AS"}
 {"asn":208137,"rir":"ripencc","domain":"feoprest.info","cc":"RO","asname":"FPS12"}
 {"asn":208185,"rir":"ripencc","domain":"net-gate.ro","cc":"RO","asname":"NETGATE-SOLUTION-AS"}
 {"asn":208198,"rir":"ripencc","domain":"eksenbilisim.com.tr","cc":"TR","asname":"Eylul-NET"}
 {"asn":208241,"rir":"ripencc","domain":"pitline.net","cc":"UA","asname":"RADIO-LINK-PLUS"}
+{"asn":208256,"rir":"ripencc","domain":"ipswat.com","cc":"US","asname":"Bitriot"}
 {"asn":208317,"rir":"ripencc","domain":"kontrast.md","cc":"MD","asname":"Contrust-Solutions"}
 {"asn":208525,"rir":"ripencc","domain":"cloudie.hk","cc":"HK","asname":"AIRULIMITED"}
 {"asn":208846,"rir":"ripencc","domain":"atom3.com.ua","cc":"UA","asname":"ATOM3-AS"}
 {"asn":209121,"rir":"ripencc","domain":"liptel.net.ua","cc":"UA","asname":"NOVYTSKA-AS"}
 {"asn":209274,"rir":"ripencc","domain":"mortalsoft.online","cc":"RS","asname":"Kraken-Network-ISP"}
+{"asn":209319,"rir":"ripencc","domain":"ipswat.com","cc":"US","asname":"Spectriot"}
 {"asn":209373,"rir":"ripencc","domain":"swissnetwork.io","cc":"IR","asname":"SWISSNET-AS"}
 {"asn":209375,"rir":"ripencc","domain":"kontrast.md","cc":"MD","asname":"Contrust-Solutions"}
 {"asn":209396,"rir":"ripencc","domain":"kontrast.md","cc":"MD","asname":"Contrust-Solutions"}
@@ -398,6 +404,7 @@
 {"asn":213897,"rir":"ripencc","domain":"bubblesalter","cc":"BE","asname":"BUBBLES-AS"}
 {"asn":213921,"rir":"ripencc","domain":"davidascottmotorsltd","cc":"GB","asname":"DA-MOTORS-AS"}
 {"asn":213995,"rir":"ripencc","domain":"frostyhosting","cc":"RU","asname":"FROSTYHOSTING-AS"}
+{"asn":214264,"rir":"ripencc","domain":"ipswat.com","cc":"US","asname":"Spectriot"}
 {"asn":214351,"rir":"ripencc","domain":"as214351.com","cc":"GB","asname":"DEAVAU"}
 {"asn":214357,"rir":"ripencc","domain":"almaseabi.net","cc":"IR","asname":"First-Host"}
 {"asn":214422,"rir":"ripencc","domain":"qwins.co","cc":"EE","asname":"NET67X"}
@@ -408,6 +415,7 @@
 {"asn":215117,"rir":"ripencc","domain":"hosterdaddy.com","cc":"IN","asname":"HOSTERDADDY"}
 {"asn":215136,"rir":"ripencc","domain":"ryzehosting.com","cc":"AT","asname":"Ryzehosting"}
 {"asn":215183,"rir":"ripencc","domain":"vaultdweller.net","cc":"EE","asname":"zhaikov-as"}
+{"asn":215297,"rir":"ripencc","domain":"ipswat.com","cc":"US","asname":"XOR"}
 {"asn":215310,"rir":"ripencc","domain":"pfcloud.io","cc":"DE","asname":"USERCLOUD"}
 {"asn":215311,"rir":"ripencc","domain":"regxa.iq","cc":"IQ","asname":"REGXA-CLOUD"}
 {"asn":215340,"rir":"ripencc","domain":"62yun.com","cc":"RU","asname":"MySim-Nigeria"}
@@ -456,10 +464,13 @@
 {"asn":394082,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"GOOGLE-PEER"}
 {"asn":397081,"rir":"arin","domain":"valkyrie-hosting.net","cc":"US","asname":"VALKYRIE-HOSTING"}
 {"asn":397881,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"STINGERS"}
+{"asn":398481,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"NSWAT"}
+{"asn":398559,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"NSWAT"}
 {"asn":398638,"rir":"arin","domain":"jellydigital.net","cc":"US","asname":"JELLYDIGITAL"}
 {"asn":398741,"rir":"arin","domain":"62yun.com","cc":"RU","asname":"AS-VERTEXLINK-01"}
 {"asn":399073,"rir":"arin","domain":"bunnycommunications.com","cc":"US","asname":"TBB-ASN"}
 {"asn":399471,"rir":"arin","domain":"serverion.com","cc":"NL","asname":"CUSTOMER"}
+{"asn":399975,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"NSWAT"}
 {"asn":399979,"rir":"arin","domain":"493networking.cc","cc":"US","asname":"AS-493NETWORKING"}
 {"asn":400018,"rir":"arin","domain":"seacom.cc","cc":"US","asname":"CLOUD"}
 {"asn":400171,"rir":"arin","domain":"alphainfolab.com","cc":"IN","asname":"AS-AINFO"}
@@ -469,13 +480,19 @@
 {"asn":400506,"rir":"arin","domain":"blackappleus.com","cc":"US","asname":"BAIAS"}
 {"asn":400522,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"ROOTCLOUD"}
 {"asn":400641,"rir":"arin","domain":"ipv4holdings.net","cc":"US","asname":"IPV4HOLDINGS"}
+{"asn":400842,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"NSWAT"}
 {"asn":400992,"rir":"arin","domain":"62yun.com","cc":"RU","asname":"ZHOUYISAT-COMMUNICATIONS"}
 {"asn":401142,"rir":"arin","domain":"acerdp.io","cc":"RO","asname":"ACERDP"}
+{"asn":401576,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"BITRIOT"}
+{"asn":401591,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"NOVABROADBAND"}
 {"asn":401626,"rir":"arin","domain":"netiface.co.uk","cc":"GB","asname":"NETIFACE-TORONTO"}
 {"asn":401696,"rir":"arin","domain":"cognetcloud.com","cc":"HK","asname":"COGNETCLOUD"}
 {"asn":401701,"rir":"arin","domain":"cognetcloud.com","cc":"HK","asname":"COGNETCLOUD-2"}
 {"asn":402075,"rir":"arin","domain":"securecommsgroup.xyz","cc":"US","asname":"PEEKABO"}
+{"asn":402093,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"BLUE-SPECTRUMS"}
 {"asn":402253,"rir":"arin","domain":"skntelecom.com","cc":"KN","asname":"SKN-NETWORK-1"}
+{"asn":402345,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"RH"}
 {"asn":402647,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"NETRONEX_SOLUTIONS"}
+{"asn":402830,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"NEXT"}
 {"asn":403005,"rir":"arin","domain":"blatant.host","cc":"SC","asname":"BLATANTHOST"}
-{"type":"metadata","timestamp":1797332204,"size":42825,"records":480,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
+{"type":"metadata","timestamp":1797337604,"size":44187,"records":497,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
