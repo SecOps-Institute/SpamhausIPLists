@@ -235,6 +235,8 @@
 {"asn":152646,"rir":"apnic","domain":"rakinit.com.bd","cc":"BD","asname":"RAKINIT-AS-AP"}
 {"asn":152689,"rir":"apnic","domain":"hasanhost.com.bd","cc":"BD","asname":"HASANHOST-AS-AP"}
 {"asn":153383,"rir":"apnic","domain":"nazimhost.com.bd","cc":"BD","asname":"NAZIMHOST-AS-AP"}
+{"asn":153568,"rir":"apnic","domain":"newdhaka.net","cc":"BD","asname":"NEWDHAKAHARDWARE-AS-AP"}
+{"asn":153622,"rir":"apnic","domain":"newdhaka.net","cc":"BD","asname":"MADINAIT-AS-AP"}
 {"asn":154177,"rir":"apnic","domain":"kaopuyun.com","cc":"CN","asname":"LIGHT4-AS-AP"}
 {"asn":154206,"rir":"apnic","domain":"cloudie.hk","cc":"HK","asname":"CDN1COM-AS-AP"}
 {"asn":155037,"rir":"apnic","domain":"techmoved.com","cc":"BD","asname":"TECHMOVED-AS-AP"}
@@ -368,7 +370,6 @@
 {"asn":210705,"rir":"ripencc","domain":"rapidoserver.com","cc":"IR","asname":"AliMonfared"}
 {"asn":210707,"rir":"ripencc","domain":"dadeh-pardazesh-boroumand-kerman","cc":"IR","asname":"Company"}
 {"asn":210714,"rir":"ripencc","domain":"eksenbilisim.com.tr","cc":"TR","asname":"WORLD-NET-ISP-Provider"}
-{"asn":210809,"rir":"ripencc","domain":"fxmail.club","cc":"GB","asname":"UniFlex"}
 {"asn":210848,"rir":"ripencc","domain":"server-panel.org","cc":"SC","asname":"TK-NET"}
 {"asn":210950,"rir":"ripencc","domain":"erishennya","cc":"UA","asname":"ERISHENNYA-ASN"}
 {"asn":211066,"rir":"ripencc","domain":"ryzehosting.com","cc":"AT","asname":"RYZEHOSTING-TRADING"}
@@ -495,4 +496,4 @@
 {"asn":402647,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"NETRONEX_SOLUTIONS"}
 {"asn":402830,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"NEXT"}
 {"asn":403005,"rir":"arin","domain":"blatant.host","cc":"SC","asname":"BLATANTHOST"}
-{"type":"metadata","timestamp":1797337604,"size":44187,"records":497,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
+{"type":"metadata","timestamp":1797422204,"size":44290,"records":498,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
