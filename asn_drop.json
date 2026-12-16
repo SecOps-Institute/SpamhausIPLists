@@ -361,6 +361,7 @@
 {"asn":210006,"rir":"ripencc","domain":"shereverov.marat","cc":"KZ","asname":"ASKZ"}
 {"asn":210240,"rir":"ripencc","domain":"nts.center","cc":"RU","asname":"NTC-AS"}
 {"asn":210316,"rir":"ripencc","domain":"elekoms.net.ua","cc":"UA","asname":"ELEKOMS-AS"}
+{"asn":210328,"rir":"ripencc","domain":"almazcloud.network","cc":"RU","asname":"ALMAZ"}
 {"asn":210457,"rir":"ripencc","domain":"kyonix.com","cc":"RU","asname":"KYONIX"}
 {"asn":210530,"rir":"ripencc","domain":"ipconnect.services","cc":"SC","asname":"ip2con"}
 {"asn":210546,"rir":"ripencc","domain":"chosting.solutions","cc":"UA","asname":"CHSL-ONE"}
@@ -500,4 +501,4 @@
 {"asn":402830,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"NEXT"}
 {"asn":403005,"rir":"arin","domain":"blatant.host","cc":"SC","asname":"BLATANTHOST"}
 {"asn":403092,"rir":"arin","domain":"hostram.com","cc":"US","asname":"HOSTRAM"}
-{"type":"metadata","timestamp":1797436604,"size":44618,"records":502,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
+{"type":"metadata","timestamp":1797449204,"size":44706,"records":503,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
