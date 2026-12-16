@@ -108,6 +108,7 @@
 {"asn":54497,"rir":"arin","domain":"lhwebtech.com","cc":"US","asname":"LHWEBTECH-AS"}
 {"asn":54590,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"BLUE-SPECTRUMS"}
 {"asn":54801,"rir":"arin","domain":"zillionnetwork.com","cc":"HK","asname":"ZILLION-NETWORK"}
+{"asn":55072,"rir":"arin","domain":"hostram.com","cc":"US","asname":"HOSTRAM"}
 {"asn":55154,"rir":"arin","domain":"madgenius.com","cc":"US","asname":"MADGEN-01"}
 {"asn":55748,"rir":"apnic","domain":"morsejp.com","cc":"JP","asname":"MORSE-JP"}
 {"asn":55933,"rir":"apnic","domain":"cloudie.hk","cc":"HK","asname":"CLOUDIE-AS-AP"}
@@ -436,6 +437,7 @@
 {"asn":216246,"rir":"ripencc","domain":"aeza.net","cc":"RU","asname":"RU-AEZA-AS"}
 {"asn":216378,"rir":"ripencc","domain":"net-gate.ro","cc":"RO","asname":"NETGATE-COMUNICATIONS-AS"}
 {"asn":216475,"rir":"ripencc","domain":"nktele.com","cc":"RU","asname":"nktelecom"}
+{"asn":217891,"rir":"ripencc","domain":"coregrid.network","cc":"US","asname":"COREGRID"}
 {"asn":217989,"rir":"ripencc","domain":"colocatel.com","cc":"SC","asname":"HEROIC-NETWORKS-AS"}
 {"asn":218063,"rir":"ripencc","domain":"blatant.host","cc":"SC","asname":"RAIHAN-AS"}
 {"asn":218219,"rir":"ripencc","domain":"darkvps.pro","cc":"BG","asname":"Denev"}
@@ -482,6 +484,7 @@
 {"asn":400522,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"ROOTCLOUD"}
 {"asn":400641,"rir":"arin","domain":"ipv4holdings.net","cc":"US","asname":"IPV4HOLDINGS"}
 {"asn":400842,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"NSWAT"}
+{"asn":400968,"rir":"arin","domain":"hostram.com","cc":"US","asname":"HOSTRAM"}
 {"asn":400992,"rir":"arin","domain":"62yun.com","cc":"RU","asname":"ZHOUYISAT-COMMUNICATIONS"}
 {"asn":401142,"rir":"arin","domain":"acerdp.io","cc":"RO","asname":"ACERDP"}
 {"asn":401576,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"BITRIOT"}
@@ -496,4 +499,5 @@
 {"asn":402647,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"NETRONEX_SOLUTIONS"}
 {"asn":402830,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"NEXT"}
 {"asn":403005,"rir":"arin","domain":"blatant.host","cc":"SC","asname":"BLATANTHOST"}
-{"type":"metadata","timestamp":1797422204,"size":44290,"records":498,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
+{"asn":403092,"rir":"arin","domain":"hostram.com","cc":"US","asname":"HOSTRAM"}
+{"type":"metadata","timestamp":1797436604,"size":44618,"records":502,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
