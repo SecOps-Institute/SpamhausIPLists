@@ -1,7 +1,7 @@
 {"asn":245,"rir":"arin","domain":"planningresearchcorp.com","cc":"US","asname":"PRC-AS"}
 {"asn":2601,"rir":"ripencc","domain":"pitline.net","cc":"UA","asname":"RADIOLINK-AS"}
 {"asn":2702,"rir":"arin","domain":"novx-systems","cc":"US","asname":"INTERSERVE"}
-{"asn":3507,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"IPSWAT_TEAM"}
+{"asn":3507,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"IPSWAT"}
 {"asn":3563,"rir":"arin","domain":"pilot.net","cc":"US","asname":"PILOT-ASN"}
 {"asn":5060,"rir":"ripencc","domain":"darkness-reigns.net","cc":"NL","asname":"DE-KAT"}
 {"asn":5061,"rir":"ripencc","domain":"darkness-reigns.net","cc":"NL","asname":"DRH-RND"}
@@ -501,4 +501,4 @@
 {"asn":402830,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"NEXT"}
 {"asn":403005,"rir":"arin","domain":"blatant.host","cc":"SC","asname":"BLATANTHOST"}
 {"asn":403092,"rir":"arin","domain":"hostram.com","cc":"US","asname":"HOSTRAM"}
-{"type":"metadata","timestamp":1797449204,"size":44706,"records":503,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
+{"type":"metadata","timestamp":1797483404,"size":44701,"records":503,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
