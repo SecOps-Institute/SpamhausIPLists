@@ -437,6 +437,7 @@
 {"asn":216246,"rir":"ripencc","domain":"aeza.net","cc":"RU","asname":"RU-AEZA-AS"}
 {"asn":216378,"rir":"ripencc","domain":"net-gate.ro","cc":"RO","asname":"NETGATE-COMUNICATIONS-AS"}
 {"asn":216475,"rir":"ripencc","domain":"nktele.com","cc":"RU","asname":"nktelecom"}
+{"asn":217877,"rir":"ripencc","domain":"veltaris.net","cc":"US","asname":"VELTARIS"}
 {"asn":217891,"rir":"ripencc","domain":"coregrid.network","cc":"US","asname":"COREGRID"}
 {"asn":217989,"rir":"ripencc","domain":"colocatel.com","cc":"SC","asname":"HEROIC-NETWORKS-AS"}
 {"asn":218063,"rir":"ripencc","domain":"blatant.host","cc":"SC","asname":"RAIHAN-AS"}
@@ -500,4 +501,4 @@
 {"asn":402830,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"NEXT"}
 {"asn":403005,"rir":"arin","domain":"blatant.host","cc":"SC","asname":"BLATANTHOST"}
 {"asn":403092,"rir":"arin","domain":"hostram.com","cc":"US","asname":"HOSTRAM"}
-{"type":"metadata","timestamp":1797598604,"size":44614,"records":502,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
+{"type":"metadata","timestamp":1797602204,"size":44699,"records":503,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
