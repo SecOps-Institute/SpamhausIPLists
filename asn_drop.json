@@ -103,7 +103,7 @@
 {"asn":52138,"rir":"ripencc","domain":"darkness-reigns.net","cc":"NL","asname":"DARKNESS-REIGNS-AS3-B"}
 {"asn":52209,"rir":"ripencc","domain":"lordvps.net","cc":"IR","asname":"LORDVPSNLNETWORKNL"}
 {"asn":53958,"rir":"arin","domain":"auproxies.com","cc":"US","asname":"BART-BM"}
-{"asn":54255,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"BS"}
+{"asn":54255,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"BITSTINE-COMMUNICATIONS"}
 {"asn":54497,"rir":"arin","domain":"lhwebtech.com","cc":"US","asname":"LHWEBTECH-AS"}
 {"asn":54590,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"BLUE-SPECTRUMS"}
 {"asn":54801,"rir":"arin","domain":"zillionnetwork.com","cc":"HK","asname":"ZILLION-NETWORK"}
@@ -501,4 +501,4 @@
 {"asn":402830,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"NEXT"}
 {"asn":403005,"rir":"arin","domain":"blatant.host","cc":"SC","asname":"BLATANTHOST"}
 {"asn":403092,"rir":"arin","domain":"hostram.com","cc":"US","asname":"HOSTRAM"}
-{"type":"metadata","timestamp":1797649004,"size":44679,"records":503,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
+{"type":"metadata","timestamp":1797742604,"size":44700,"records":503,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
