@@ -340,6 +340,7 @@
 {"asn":208317,"rir":"ripencc","domain":"kontrast.md","cc":"MD","asname":"Contrust-Solutions"}
 {"asn":208525,"rir":"ripencc","domain":"cloudie.hk","cc":"HK","asname":"AIRULIMITED"}
 {"asn":208846,"rir":"ripencc","domain":"atom3.com.ua","cc":"UA","asname":"ATOM3-AS"}
+{"asn":208885,"rir":"ripencc","domain":"noyobzoda-faridduni-saidilhom","cc":"TJ","asname":"NFS-AS"}
 {"asn":209121,"rir":"ripencc","domain":"liptel.net.ua","cc":"UA","asname":"NOVYTSKA-AS"}
 {"asn":209274,"rir":"ripencc","domain":"mortalsoft.online","cc":"RS","asname":"Kraken-Network-ISP"}
 {"asn":209319,"rir":"ripencc","domain":"ipswat.com","cc":"US","asname":"Spectriot"}
@@ -443,6 +444,7 @@
 {"asn":217989,"rir":"ripencc","domain":"colocatel.com","cc":"SC","asname":"HEROIC-NETWORKS-AS"}
 {"asn":218063,"rir":"ripencc","domain":"blatant.host","cc":"SC","asname":"RAIHAN-AS"}
 {"asn":218219,"rir":"ripencc","domain":"darkvps.pro","cc":"BG","asname":"Denev"}
+{"asn":218688,"rir":"ripencc","domain":"wuldillc","cc":"GE","asname":"WL661-AS"}
 {"asn":218731,"rir":"ripencc","domain":"qwins.co","cc":"EE","asname":"Andris-Jakovlevs"}
 {"asn":218732,"rir":"ripencc","domain":"rapidoserver.com","cc":"IR","asname":"rapidoserver"}
 {"asn":218785,"rir":"ripencc","domain":"tcdatacenter.com","cc":"HK","asname":"TC-DATACENTER"}
@@ -502,4 +504,4 @@
 {"asn":402830,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"NEXT"}
 {"asn":403005,"rir":"arin","domain":"blatant.host","cc":"SC","asname":"BLATANTHOST"}
 {"asn":403092,"rir":"arin","domain":"hostram.com","cc":"US","asname":"HOSTRAM"}
-{"type":"metadata","timestamp":1797839804,"size":44790,"records":504,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
+{"type":"metadata","timestamp":1797850604,"size":44971,"records":506,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
