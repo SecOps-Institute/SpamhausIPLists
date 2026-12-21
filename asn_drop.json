@@ -257,6 +257,7 @@
 {"asn":199420,"rir":"ripencc","domain":"fly-group.ru","cc":"RU","asname":"FLYGROUP-AS"}
 {"asn":199457,"rir":"ripencc","domain":"solidserver.io","cc":"HK","asname":"SolidCore"}
 {"asn":199467,"rir":"ripencc","domain":"swissnetwork.io","cc":"IR","asname":"Hossein_Zangooei"}
+{"asn":199479,"rir":"ripencc","domain":"amtp.net","cc":"RU","asname":"AMTP-AS"}
 {"asn":199804,"rir":"ripencc","domain":"the-first-east-star","cc":"GB","asname":"TFES-AS"}
 {"asn":200051,"rir":"ripencc","domain":"kyonix.com","cc":"RU","asname":"VPSLab-Networks"}
 {"asn":200130,"rir":"ripencc","domain":"ryzehosting.com","cc":"AT","asname":"SIMON-MARIACHER"}
@@ -504,4 +505,4 @@
 {"asn":402830,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"NEXT"}
 {"asn":403005,"rir":"arin","domain":"blatant.host","cc":"SC","asname":"BLATANTHOST"}
 {"asn":403092,"rir":"arin","domain":"hostram.com","cc":"US","asname":"HOSTRAM"}
-{"type":"metadata","timestamp":1797850604,"size":44971,"records":506,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
+{"type":"metadata","timestamp":1797854204,"size":45051,"records":507,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
