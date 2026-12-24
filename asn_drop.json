@@ -271,7 +271,7 @@
 {"asn":201572,"rir":"ripencc","domain":"ekoiniciative.pp.ua","cc":"UA","asname":"EKO-INICIATIVE-AS"}
 {"asn":201626,"rir":"ripencc","domain":"bignet.ua","cc":"UA","asname":"PODILLIA-AS"}
 {"asn":201738,"rir":"ripencc","domain":"changway.hk","cc":"HK","asname":"UFO-TECHNOLOGIES-LIMITED"}
-{"asn":201813,"rir":"ripencc","domain":"kontrast.md","cc":"MD","asname":"Deklonix"}
+{"asn":201813,"rir":"ripencc","domain":"kontrast.md","cc":"MD","asname":"CONTRUST"}
 {"asn":201824,"rir":"ripencc","domain":"stat-cons","cc":"GB","asname":"stat-cons-as"}
 {"asn":201836,"rir":"ripencc","domain":"garant-plus-inform","cc":"UA","asname":"GARANT-AS"}
 {"asn":202144,"rir":"ripencc","domain":"chempir","cc":"UA","asname":"CHEMPIR-AS"}
@@ -352,7 +352,7 @@
 {"asn":209425,"rir":"ripencc","domain":"lordvps.net","cc":"IR","asname":"KOI-AS"}
 {"asn":209605,"rir":"ripencc","domain":"serveroffer.lt","cc":"LT","asname":"hostbaltic"}
 {"asn":209868,"rir":"ripencc","domain":"kontrast.md","cc":"MD","asname":"Contrust-Solutions"}
-{"asn":209883,"rir":"ripencc","domain":"kontrast.md","cc":"MD","asname":"Deklonix"}
+{"asn":209883,"rir":"ripencc","domain":"kontrast.md","cc":"MD","asname":"CONTRUST"}
 {"asn":209889,"rir":"ripencc","domain":"kontrast.md","cc":"MD","asname":"Contrust-Solutions"}
 {"asn":209896,"rir":"ripencc","domain":"kontrast.md","cc":"MD","asname":"LexistarAllianceLTD"}
 {"asn":209944,"rir":"ripencc","domain":"kontrast.md","cc":"MD","asname":"EJX"}
@@ -505,4 +505,4 @@
 {"asn":402830,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"NEXT"}
 {"asn":403005,"rir":"arin","domain":"blatant.host","cc":"SC","asname":"BLATANTHOST"}
 {"asn":403092,"rir":"arin","domain":"hostram.com","cc":"US","asname":"HOSTRAM"}
-{"type":"metadata","timestamp":1797854204,"size":45051,"records":507,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
+{"type":"metadata","timestamp":1798084604,"size":45051,"records":507,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
