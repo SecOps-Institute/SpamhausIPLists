@@ -85,7 +85,7 @@
 {"asn":48214,"rir":"ripencc","domain":"lordvps.net","cc":"IR","asname":"GAJNET-CDN-IRAN"}
 {"asn":48589,"rir":"ripencc","domain":"imtigernet","cc":"GB","asname":"TIGER"}
 {"asn":48693,"rir":"ripencc","domain":"ntup.net","cc":"RU","asname":"NTSERVICE-AS"}
-{"asn":49418,"rir":"ripencc","domain":"chosting.solutions","cc":"UA","asname":"AS-NETSHIELD"}
+{"asn":49418,"rir":"ripencc","domain":"chosting.solutions","cc":"UA","asname":"as-name"}
 {"asn":49443,"rir":"ripencc","domain":"kontrast.md","cc":"MD","asname":"Contrust-Solutions"}
 {"asn":49471,"rir":"ripencc","domain":"darkness-reigns.net","cc":"NL","asname":"TPK-AS"}
 {"asn":49500,"rir":"ripencc","domain":"darkness-reigns.net","cc":"NL","asname":"DE-KAT-AS2"}
@@ -505,4 +505,4 @@
 {"asn":402830,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"NEXT"}
 {"asn":403005,"rir":"arin","domain":"blatant.host","cc":"SC","asname":"BLATANTHOST"}
 {"asn":403092,"rir":"arin","domain":"hostram.com","cc":"US","asname":"HOSTRAM"}
-{"type":"metadata","timestamp":1798084604,"size":45051,"records":507,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
+{"type":"metadata","timestamp":1798514804,"size":45046,"records":507,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
