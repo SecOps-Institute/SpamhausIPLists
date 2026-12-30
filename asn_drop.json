@@ -417,7 +417,7 @@
 {"asn":214961,"rir":"ripencc","domain":"stellar-group.fr","cc":"BE","asname":"STELLARGROUPSAS"}
 {"asn":215117,"rir":"ripencc","domain":"hosterdaddy.com","cc":"IN","asname":"HOSTERDADDY"}
 {"asn":215136,"rir":"ripencc","domain":"ryzehosting.com","cc":"AT","asname":"Ryzehosting"}
-{"asn":215183,"rir":"ripencc","domain":"vaultdweller.net","cc":"EE","asname":"zhaikov-as"}
+{"asn":215183,"rir":"ripencc","domain":"vaultdweller.net","cc":"EE","asname":"ZHK-AS"}
 {"asn":215297,"rir":"ripencc","domain":"ipswat.com","cc":"US","asname":"XOR"}
 {"asn":215310,"rir":"ripencc","domain":"pfcloud.io","cc":"DE","asname":"USERCLOUD"}
 {"asn":215311,"rir":"ripencc","domain":"regxa.iq","cc":"IQ","asname":"REGXA-CLOUD"}
@@ -503,4 +503,4 @@
 {"asn":402830,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"NEXT"}
 {"asn":403005,"rir":"arin","domain":"blatant.host","cc":"SC","asname":"BLATANTHOST"}
 {"asn":403092,"rir":"arin","domain":"hostram.com","cc":"US","asname":"HOSTRAM"}
-{"type":"metadata","timestamp":1798595804,"size":44861,"records":505,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
+{"type":"metadata","timestamp":1798603004,"size":44857,"records":505,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
