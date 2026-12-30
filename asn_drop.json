@@ -335,7 +335,6 @@
 {"asn":207986,"rir":"ripencc","domain":"ozon.ru","cc":"RU","asname":"OZON-BANK-AS"}
 {"asn":208137,"rir":"ripencc","domain":"feoprest.info","cc":"RO","asname":"FPS12"}
 {"asn":208185,"rir":"ripencc","domain":"net-gate.ro","cc":"RO","asname":"NETGATE-SOLUTION-AS"}
-{"asn":208198,"rir":"ripencc","domain":"eksenbilisim.com.tr","cc":"TR","asname":"Eylul-NET"}
 {"asn":208241,"rir":"ripencc","domain":"pitline.net","cc":"UA","asname":"RADIO-LINK-PLUS"}
 {"asn":208256,"rir":"ripencc","domain":"ipswat.com","cc":"US","asname":"Bitriot"}
 {"asn":208317,"rir":"ripencc","domain":"kontrast.md","cc":"MD","asname":"Contrust-Solutions"}
@@ -390,7 +389,6 @@
 {"asn":212283,"rir":"ripencc","domain":"rosa-holidays.com","cc":"BG","asname":"ROZA-AS"}
 {"asn":212622,"rir":"ripencc","domain":"livecomm","cc":"UA","asname":"LIVECOMM-AS"}
 {"asn":212651,"rir":"ripencc","domain":"d-conect","cc":"UA","asname":"D-CONECT-AS"}
-{"asn":212666,"rir":"ripencc","domain":"eksenbilisim.com.tr","cc":"TR","asname":"ipv4-net"}
 {"asn":212867,"rir":"ripencc","domain":"brutalproxies.com","cc":"NL","asname":"SIPALTO"}
 {"asn":213035,"rir":"ripencc","domain":"serverion.com","cc":"NL","asname":"AS-SERVERION"}
 {"asn":213137,"rir":"ripencc","domain":"kontrast.md","cc":"MD","asname":"Contrust"}
@@ -505,4 +503,4 @@
 {"asn":402830,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"NEXT"}
 {"asn":403005,"rir":"arin","domain":"blatant.host","cc":"SC","asname":"BLATANTHOST"}
 {"asn":403092,"rir":"arin","domain":"hostram.com","cc":"US","asname":"HOSTRAM"}
-{"type":"metadata","timestamp":1798514804,"size":45046,"records":507,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
+{"type":"metadata","timestamp":1798595804,"size":44861,"records":505,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
