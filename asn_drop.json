@@ -504,4 +504,5 @@
 {"asn":403005,"rir":"arin","domain":"blatant.host","cc":"SC","asname":"BLATANTHOST"}
 {"asn":403092,"rir":"arin","domain":"hostram.com","cc":"US","asname":"HOSTRAM"}
 {"asn":403165,"rir":"arin","domain":"fineproxy.org","cc":"RU","asname":"NWSL"}
-{"type":"metadata","timestamp":1798718204,"size":44936,"records":506,"copyright":"(c) 2026 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
+{"asn":403346,"rir":"arin","domain":"ipswat.com","cc":"US","asname":"MOBILE_X_COMMUNICATIONS"}
+{"type":"metadata","timestamp":1798811804,"size":45031,"records":507,"copyright":"(c) 2027 The Spamhaus Project SLU","terms":"https://www.spamhaus.org/drop/terms/"}
